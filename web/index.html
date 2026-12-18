@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#092B55">
+<title>File Master Blue</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="boot">
+  <svg class="boot-logo" viewBox="0 0 96 96" aria-hidden="true">
+    <rect width="96" height="96" rx="22" fill="#1565D8"/>
+    <path d="M18 34a6 6 0 0 1 6-6h14l6 7h28a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6z" fill="#fff"/>
+    <rect x="30" y="22" width="30" height="24" rx="3" fill="#EAF3FF" transform="rotate(-6 45 34)"/>
+    <circle cx="68" cy="66" r="12" fill="#2979FF" stroke="#fff" stroke-width="4"/>
+    <path d="M62.5 66l4 4 7-8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="boot-title">File Master Blue &middot; فایل مستر</div>
+  <div class="boot-spin"></div>
+  <div id="boot-msg" class="boot-msg">Loading… / در حال بارگذاری…</div>
+  <pre id="boot-diag" class="boot-diag" hidden></pre>
+</div>
+<div id="app"></div>
+<script src="boot.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

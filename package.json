@@ -1,0 +1,22 @@
+{
+  "name": "file-master-blue",
+  "version": "1.0.0",
+  "description": "File Master Blue (فایل مستر) - offline file manager for Android. By Hamid & Hamed Yarali.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Hamid Yarali & Hamed Yarali",
+  "scripts": {
+    "build:web": "node scripts/build-web.mjs",
+    "check:es": "es-check es2018 android/app/src/main/assets/www/*.js",
+    "test:unit": "node scripts/run-unit-tests.mjs",
+    "build:apk": "node scripts/build-apk.mjs",
+    "keystore": "node scripts/make-keystore.mjs",
+    "verify:apk": "node scripts/verify-apk.mjs"
+  },
+  "devDependencies": {
+    "es-check": "^7.2.1",
+    "esbuild": "^0.24.0",
+    "vazirmatn": "^33.0.3"
+  }
+}

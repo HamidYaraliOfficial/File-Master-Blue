@@ -1,0 +1,10 @@
+// Android Studio / Gradle build (alternative to scripts/build-apk.mjs). Not executed in the original delivery environment.
+pluginManagement {
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories { google(); mavenCentral() }
+}
+rootProject.name = "FileMasterBlue"
+include(":app")
